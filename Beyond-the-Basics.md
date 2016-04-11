@@ -40,11 +40,11 @@ On the other hand, very large figures might have room for many more tick marks.
 
 The macro is able to fit an axis range using more than one variable.
 
-    E.g., if you are including error bars in your plot.
+- E.g., if you are including error bars in your plot.
 
 The macro is also able to incorporate hardcoded values into the axis range.
 
-    E.g., if you want to make sure zero is included in your axis range.
+- E.g., if you want to make sure zero is included in your axis range.
 
 ```
 *--- multiple variables (var=) and zero (val=) ---;
