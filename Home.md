@@ -9,7 +9,7 @@ This approach is nice in that we only have to write the code once. Every time we
 And then along comes SGPLOT and the default axis ranges are so much better. In fact, they are *almost* good enough to make axis macros obsolete. But not quite. 
 
 - Sometimes you know something that SGPLOT does not.
-- Sometimes you want continuous axes across multiple plots.
+- Sometimes you want consistent axes across multiple plots.
 - Sometimes you want a different number of tick marks than what SGPLOT is willing to give you.
 - And sometimes you just have to use GPLOT.
 
