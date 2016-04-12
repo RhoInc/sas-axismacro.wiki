@@ -33,7 +33,7 @@ run;
 
 ![sas-axismacro unbounded](https://github.com/RhoInc/sas-axismacro/blob/master/img/unb1.png)
 
-The next examples shows how to use the optional macro parameter Threshold. This parameter can be though of as a combination of the `YAXIS` options `THRESHOLDMIN` and `THRESHOLDMAX`. We use `THRESHOLD=0.5`, which means that bounding tick marks will be added if data points extend at least half way to the next tick mark.
+The next examples shows how to use the optional macro parameter Threshold. This parameter can be thought of as a combination of the `YAXIS` options `THRESHOLDMIN` and `THRESHOLDMAX`. We use `THRESHOLD=0.5`, which means that bounding tick marks will be added if data points extend at least half way to the next tick mark.
 
 ```
 *---------- specifiy a threshold ----------;
