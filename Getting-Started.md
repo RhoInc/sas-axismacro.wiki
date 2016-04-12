@@ -57,3 +57,5 @@ run;
 ![sas-axismacro getting started](https://github.com/RhoInc/sas-axismacro/blob/master/img/gs2.png)
 
 Now that the macro code is in place, the `YAXIS` is on autopilot for all of eternity; just set it and forget it!
+
+Visit the [Beyond the Basics](https://github.com/RhoInc/sas-axismacro/wiki/Beyond%20the%20Basics) page to see a slightly more advanced application of the %axisorder macro.
