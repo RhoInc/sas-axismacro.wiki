@@ -15,4 +15,4 @@ And then along comes SGPLOT and the default axis ranges are so much better. In f
 
 For these reasons and more, the existence of SGPLOT is not quite enough to do away with the need to have and use axis macros in certain situations.
 
-
+Visit the [Getting Started](https://github.com/RhoInc/sas-axismacro/wiki/Getting%20Started) page to see a very basic application of the %axisorder macro.
