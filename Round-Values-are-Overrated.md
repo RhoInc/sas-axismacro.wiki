@@ -30,3 +30,5 @@ The amount of wasted space at top and bottom is what drives the selection of the
 ```
 
 ![sas-axismacro round values](https://github.com/RhoInc/sas-axismacro/blob/master/img/rv2.png)
+
+Visit the [Unbounded Data Points](https://github.com/RhoInc/sas-axismacro/wiki/Unbounded%20Data%20Points) page to see how to obtain axis ranges that allow the highest/lowest data points to be unbounded by tick marks.
