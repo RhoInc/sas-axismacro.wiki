@@ -56,3 +56,5 @@ The macro is also able to incorporate hardcoded values into the axis range.
 ```
 
 ![sas-axismacro beyond the basics](https://github.com/RhoInc/sas-axismacro/blob/master/img/bb4.png)
+
+Visit the [An ODS Graphics Digression](https://github.com/RhoInc/sas-axismacro/wiki/An%20ODS%20Graphics%20Digression) page to see a mini-rant about the default ODS Graphics continuous axis ranges.
