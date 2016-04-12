@@ -76,3 +76,5 @@ ods graphics / height=12in width=9in;
 ![sas-axismacro ods digression](https://github.com/RhoInc/sas-axismacro/blob/master/img/dig8.png)
 
 Thus endeth the digression. 
+
+Visit the [Round Values are Overrated](https://github.com/RhoInc/sas-axismacro/wiki/Round%20Values%20are%20Overrated) page to see how to obtain less-round by values in your axis range.
