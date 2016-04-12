@@ -1,4 +1,4 @@
- The default for the %AxisOrder macro is to return by values of the form:
+ The default for the %axisorder macro is to return by values of the form:
 
 - 1, 2, 2.5, or 5.
 
