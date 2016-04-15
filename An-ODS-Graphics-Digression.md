@@ -1,4 +1,4 @@
-The aesthetics of ODS Graphics are very different from those of SAS/GRAPH. One notable difference is that by default ODS Graphics do not require that all data points be bounded by tick marks.
+The aesthetics of ODS Graphics are very different from those of SAS/GRAPH. One notable difference is that by default, ODS Graphics do not require that all data points be bounded by tick marks.
 
 ![sas-axismacro ods digression](https://github.com/RhoInc/sas-axismacro/blob/master/img/dig1.png)
 
@@ -34,7 +34,7 @@ ods graphics / height=12in width=9in;
 
 ![sas-axismacro ods digression](https://github.com/RhoInc/sas-axismacro/blob/master/img/dig5.png)
 
-This insistence on the part of SAS that we use a certain number of tick marks is not appealing. Instead it makes more sense to use the %axisorder macro and specify a value of MajTarg that makes sense based on the height of your output.
+SAS's insistence that we use a certain number of tick marks is not appealing. Instead, it makes more sense to use the %axisorder macro and specify a value of MajTarg that makes sense based on the height of your output.
 
 ```
 *--- 2in tall - MajTarg=4 ---;
