@@ -2,7 +2,7 @@ The aesthetics of ODS Graphics are very different from those of SAS/GRAPH. One n
 
 ![sas-axismacro ods digression](https://github.com/RhoInc/sas-axismacro/blob/master/img/dig1.png)
 
-The simplest way to bound all data points with tick marks in ODS Graphics is to use the options THRESHOLDMIN and THRESHOLDMAX (9.3 and higher).
+The simplest way to bound all data points with tick marks in ODS Graphics is to use the options `THRESHOLDMIN` and `THRESHOLDMAX` (9.3 and higher).
 
 ```
 *--- using thresholds ---;
@@ -34,7 +34,7 @@ ods graphics / height=12in width=9in;
 
 ![sas-axismacro ods digression](https://github.com/RhoInc/sas-axismacro/blob/master/img/dig5.png)
 
-SAS's insistence that we use a certain number of tick marks is not appealing. Instead, it makes more sense to use the %axisorder macro and specify a value of MajTarg that makes sense based on the height of your output.
+SAS's insistence that we use a certain number of tick marks is not appealing. Instead, it makes more sense to use the %axisorder macro and specify a value of `MajTarg` that makes sense based on the height of your output.
 
 ```
 *--- 2in tall - MajTarg=4 ---;
