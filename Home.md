@@ -6,7 +6,7 @@ axis1 order=(&start to &end by &by);
 
 This approach is nice in that we only have to write the code once. Every time we rerun the code the macro will recalculate the range for us based on the current data. Think of it as self-maintaining code.
 
-Then along comes SGPLOT and the default axis ranges are so much better. In fact, they are *almost* good enough to make axis macros obsolete, but not quite.
+Then along comes SGPLOT and the default axis ranges are so much better. In particular the spacing of tick marks is just right and the by increments are always nice round numbers. In fact, they are *almost* good enough to make axis macros obsolete, but not quite. Just a few of the reasons you might still need an axis macro from time to time are:
 
 - Sometimes you know something that SGPLOT does not.
 - Sometimes you want consistent axes across multiple plots.
