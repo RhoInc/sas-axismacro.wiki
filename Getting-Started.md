@@ -29,7 +29,7 @@ run;
 
 ![sas-axismacro getting started](https://github.com/RhoInc/sas-axismacro/blob/master/img/gs1.png)
 
-Many viewers will be put off by the fact that there are not tick marks to bound the low and high values on the y-axis. While there are options for forcing SGPLOT to give you bounding tick marks in later SAS versions, the %axisorder macro can give you bounding tick marks regardless of the SAS version. 
+Many viewers will be put off by the fact that there are no tick marks to bound the low and high values on the y-axis. While there are options for forcing SGPLOT to give you bounding tick marks in later SAS versions, the %axisorder macro can give you bounding tick marks regardless of the SAS version. 
 
 The result of the below macro call is a set of macro variables `&_AxisStart`, `&_AxisEnd`, and `&_AxisBy` which get used in a `YAXIS` statement. 
 
