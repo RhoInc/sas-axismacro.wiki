@@ -14,7 +14,7 @@ In this particular example, the macro selects 5 as the best choice.
 
 ![sas-axismacro round values](https://github.com/RhoInc/sas-axismacro/blob/master/img/rv1.png)
 
-However, there is an optional parameter RoundBys that will allow the macro to search among a larger set of candidate by values. The larger set adds the following values to our original list:
+However, there is an optional parameter `RoundBys` that will allow the macro to search among a larger set of candidate by values. The larger set adds the following values to our original list:
 
 - 1.25, 1.5, 3, 4, 6, 7.5, and 8
 
