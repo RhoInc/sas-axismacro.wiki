@@ -1,4 +1,4 @@
-This example moves slightly beyond the basic functionality of the %axisorder macro. 
+This example moves slightly beyond the basic functionality of the %axisorder macro. The examples on this page use the same data as the [Getting Started](https://github.com/RhoInc/sas-axismacro/wiki/Getting%20Started) examples. 
 
 The default for the macro is to try to give start, end, and by values that will result in 6 tick marks.
 
