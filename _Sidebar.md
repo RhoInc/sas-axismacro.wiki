@@ -2,7 +2,7 @@
 
 [Getting Started](https://github.com/RhoInc/sas-axismacro/wiki/Getting%20Started)
 
-[Beyond the Basics](Beyond the Basics)
+[Beyond the Basics](https://github.com/RhoInc/sas-axismacro/wiki/Beyond%20the%20Basics)
 
 [An ODS Graphics Digression](An ODS Graphics Digression)
 
