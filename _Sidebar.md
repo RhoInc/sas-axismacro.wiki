@@ -4,7 +4,7 @@
 
 [Beyond the Basics](https://github.com/RhoInc/sas-axismacro/wiki/Beyond%20the%20Basics)
 
-[An ODS Graphics Digression](An ODS Graphics Digression)
+[An ODS Graphics Digression](https://github.com/RhoInc/sas-axismacro/wiki/An%20ODS%20Graphics%20Digression)
 
 [Round Values are Overrated](Round Values are Overrated)
 
