@@ -8,5 +8,5 @@
 
 [Round Values are Overrated](https://github.com/RhoInc/sas-axismacro/wiki/Round%20Values%20are%20Overrated)
 
-[Unbounded Data Points](Unbounded Data Points)
+[Unbounded Data Points](https://github.com/RhoInc/sas-axismacro/wiki/Unbounded%20Data%20Points)
 
